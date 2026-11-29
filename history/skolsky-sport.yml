@@ -1,7 +1,7 @@
 url: https://skolskysport.sk/
-status: up
-code: 200
-responseTime: 2893
-lastUpdated: 2026-11-29T03:27:56.399Z
+status: down
+code: 500
+responseTime: 1114
+lastUpdated: 2026-11-29T12:51:44.566Z
 startTime: 2022-11-28T17:14:42.000Z
 generator: Upptime <https://github.com/upptime/upptime>
